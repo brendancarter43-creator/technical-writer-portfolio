@@ -38,4 +38,14 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  
+  - Projects:
+      - JSONPlaceholder REST API:
+          - Overview: projects/jsonplaceholder/overview.md
+          - Quickstart: projects/jsonplaceholder/quickstart.md
+          - API Reference: projects/jsonplaceholder/api-reference.md
+          - Resource Schemas: projects/jsonplaceholder/resource-schemas.md
+          - Error Handling: projects/jsonplaceholder/error-handling.md
+          - Python Integration: projects/jsonplaceholder/python-integration.md
+          - API Limitations: projects/jsonplaceholder/limitations.md
+          - Testing and Validation: projects/jsonplaceholder/testing.md
+          - Case Study: projects/jsonplaceholder/case-study.md
