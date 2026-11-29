@@ -1,0 +1,16 @@
+.venv/
+
+# Python cache files
+__pycache__/
+
+*.pyc
+
+# MkDocs generated website
+site/
+
+# Environment variables and secrets
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
