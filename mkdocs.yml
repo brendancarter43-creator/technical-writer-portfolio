@@ -35,12 +35,12 @@ markdown_extensions:
   - tables
   - pymdownx.highlight
   - pymdownx.superfences
+  - attr_list
 
 nav:
   - Home: index.md
   - Projects:
       - JSONPlaceholder REST API:
-          - Overview: projects/jsonplaceholder/overview.md
           - Quickstart: projects/jsonplaceholder/quickstart.md
           - API Reference: projects/jsonplaceholder/api-reference.md
           - Resource Schemas: projects/jsonplaceholder/resource-schemas.md
