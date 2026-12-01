@@ -34,7 +34,12 @@ markdown_extensions:
   - admonition
   - tables
   - pymdownx.highlight
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+      
   - attr_list
 
 nav:
@@ -42,6 +47,7 @@ nav:
   - Projects:
       - JSONPlaceholder REST API:
           - Quickstart: projects/jsonplaceholder/quickstart.md
+          - API Overview: projects/jsonplaceholder/api-overview.md
           - API Reference: projects/jsonplaceholder/api-reference.md
           - Resource Schemas: projects/jsonplaceholder/resource-schemas.md
           - Error Handling: projects/jsonplaceholder/error-handling.md
