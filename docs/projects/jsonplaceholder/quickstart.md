@@ -2,7 +2,7 @@
 
 JSONPlaceholder is a free REST API that provides simulated resources for testing, prototyping, and application development. Developers can interact with predefined datasets without configuring a backend service or database.
 
-This guide demonstrates how to retrieve a post using Postman, interpret the JSON response, and validate the returned data.
+This quickstart guide demonstrates how to retrieve a post using Postman, interpret the JSON response, and validate the returned data.
 
 ## Prerequisites
 
